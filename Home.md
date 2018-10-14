@@ -8,7 +8,7 @@ __0 Battle__
 * 3 Mangonel_Tower (for on top of stone towers)
 * 4 Balista_Tower (for on top of stone towers)
 * 5 Town_Square (Boost happiness based on amount of homes near. Can have a party to temponary boost more)
-* 6 Fire_Pit (This will make arrows in radkius X be on fire and do a little bit more dammage)(can only be build on stone structures)
+* 6 Fire_basket (This will make arrows in radius of X be on fire when shot and do a little bit more dammage)(can ONLY be build on stone structures)
 * 7 Trap_Pit
 * 8 Keep [C key] (Hide if already placed, can change tax for happiness) (Will hold 8 people) (Only 1 can be build on the start)
 
