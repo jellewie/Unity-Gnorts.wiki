@@ -36,10 +36,10 @@ __2 Castle structures__
 
 __3 Industial__
 * 1 Stockpile [F key]
-* 2 Lumberjack_Hut
-* 3 Stone_Quarry
-* 4 Iron_Mine
-* 5 Ox_Transport (moves wood, stone, or iron/steel. This is an option, and buildings like the woodcutter do have an option to move them thereself)
+* 2 [Lumberjack_Hut](https://github.com/jellewie/Unity-Gnorts/issues/41)
+* 3 [Stone_Quarry](https://github.com/jellewie/Unity-Gnorts/issues/43)
+* 4 [Iron_Mine](https://github.com/jellewie/Unity-Gnorts/issues/44)
+* 5 [Ox_Transport](https://github.com/jellewie/Unity-Gnorts/issues/42)
 * 6 Repair_Building (repairs structures for a little of the original cost, needs to be quite overpowered compared to real life, I don't want this to be a big focus point in the game)
 * 7 
 * 8 
