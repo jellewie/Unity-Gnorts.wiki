@@ -22,6 +22,5 @@ if true the first building is free
 
 # DestroySpecial (byte)
 
-1. Can hold a ballista (this is a Stone tower) It should also be removed [+ Code of 2]
-2. Can hold FireBasket (Stone pieces) It should also be removed [+ Code of 3]
-3. Can hold NPC's on top (they should be moved down with damage)
+1. Can hold FireBasket (or ballista) so remove it to [+ Code of 2] (Deconstruct these)
+2. Can hold NPC's on top (they should be moved down with damage)
