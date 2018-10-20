@@ -21,4 +21,5 @@ if true the first building is free
 10. Church[Needs a new window] Bribe/donate
 
 # DestroySpecial (byte)
-
+1. Can hold NPC's on top (they should be moved down with damage)
+2. same as 1 but now can hold FireBasket (Should be removed)
