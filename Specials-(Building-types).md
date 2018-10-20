@@ -21,5 +21,7 @@ if true the first building is free
 10. Church[Needs a new window] Bribe/donate
 
 # DestroySpecial (byte)
-1. Can hold NPC's on top (they should be moved down with damage)
-2. same as 1 but now can hold FireBasket (Should be removed)
+
+1. Can hold a ballista (this is a Stone tower) It should also be removed [+ Code of 2]
+2. Can hold FireBasket (Stone pieces) It should also be removed [+ Code of 3]
+3. Can hold NPC's on top (they should be moved down with damage)
