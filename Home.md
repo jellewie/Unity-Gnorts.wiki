@@ -3,7 +3,7 @@
 ## MENU LAYOUT
 
 __0 Battle__																																		
-* 1 Bridge for moat (only posible attached to a gate, and will follow the gate open/close option)
+* 1 Drawbridge (only posible attached to a gate, and will follow the gate open/close option)
 * 2 Moat
 * 3 Mangonel_Tower (for on top of stone towers)
 * 4 Balista_Tower (for on top of stone towers)
