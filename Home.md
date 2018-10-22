@@ -35,7 +35,7 @@ __2 Castle structures__
 * 10 Stone_Stair
 
 __3 Industial__
-* 1 Stockpile [F key]
+* 1 [Stockpile ](https://github.com/jellewie/Unity-Gnorts/issues/96)
 * 2 [Lumberjack_Hut](https://github.com/jellewie/Unity-Gnorts/issues/41)
 * 3 [Stone_Quarry](https://github.com/jellewie/Unity-Gnorts/issues/43)
 * 4 [Iron_Mine](https://github.com/jellewie/Unity-Gnorts/issues/44)
@@ -45,7 +45,7 @@ __3 Industial__
 * 8 
 
 __4 Food__
-* 1 Granary [G key]
+* 1 [Granary](https://github.com/jellewie/Unity-Gnorts/issues/96)
 * 2 Apple_Farm
 * 3 Cow_Farm
 * 4 Hunter (Hunters can shoot ground animals (Deers, Rabbits, wolfs, Bears)
