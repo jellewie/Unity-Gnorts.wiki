@@ -3,14 +3,14 @@
 ## MENU LAYOUT
 
 __0 Battle__																																		
-* 1 Drawbridge (only posible attached to a gate, and will follow the gate open/close option)
+* 1 [Drawbridge](https://github.com/jellewie/Unity-Gnorts/issues/91)
 * 2 Moat
 * 3 Mangonel_Tower (for on top of stone towers)
 * 4 Balista_Tower (for on top of stone towers)
 * 5 Town_Square (Boost happiness based on amount of homes near. Can have a party to temponary boost more)
-* 6 Fire_basket (This will make arrows in radius of X be on fire when shot and do a little bit more dammage)(can ONLY be build on stone structures)
+* 6 [Fire_Basket](https://github.com/jellewie/Unity-Gnorts/issues/73)
 * 7 Trap_Pit
-* 8 Keep [C key] (Hide if already placed, can change tax for happiness) (Will hold 8 people) (Only 1 can be build on the start)
+* 8 [Keep](https://github.com/jellewie/Unity-Gnorts/issues/55)
 
 __1 Military__
 * 1 Armory (Stores tools made by others like the Bow_Maker)
@@ -56,7 +56,7 @@ __4 Food__
 
 __5 MISC__
 * 1 Home (Closer to the castle = bigger home??)
-* 2 Trading_House [T key] (This building enables trading + Auto trading ?with an upgrade?; like buy wood if below 100, sell if above 200)
+* 2 [Market_Place](https://github.com/jellewie/Unity-Gnorts/issues/94)
 * 3 Church [H key] (Boost happiness based on the number of homes near. can be bribed to temporary boost more)
 * 4 Water_Well (extinguish fire. ?and makes people happier?)
 * 5 Alchemist
