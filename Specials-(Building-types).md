@@ -2,11 +2,12 @@
 if true the first building is free
 
 # BuildType (byte)
-1. Wall(Can move up and down)
-2. Wooden_Spiked
-3. Stair(Will move up and down by its surroundings)
-4. FireBasket(Can only be built on top of: Stone_Wall || Stone_Gate || Stone_Tower)
-5. ReplaceWall(can replace walls when building)
+1. Wall (Can move up and down, min 2 blocks high)
+2. SpikedWall (Can move up and down, min 4 blocks high)
+3. Stair (Will move up and down by its surroundings)
+4. FireBasket (Can only be built on top of: Stone_Wall || Stone_Gate || Stone_Tower)
+5. ReplaceWall (can replace walls when building)
+6. Bridge (Can only be placed against the front of a gate)
 
 # SpecialClick (byte)
 1. Gate(gate status)
